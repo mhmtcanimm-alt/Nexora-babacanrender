@@ -1,0 +1,3071 @@
+{
+ "fps": 30,
+ "total": 490.17,
+ "voice": [
+  {
+   "src": "voice/part1.mp3",
+   "from": 0.0,
+   "dur": 255.477
+  },
+  {
+   "src": "voice/part2.mp3",
+   "from": 256.077,
+   "dur": 232.594
+  }
+ ],
+ "lines": [
+  {
+   "text": "You wake up one morning and notice something strange.",
+   "start": 0.0,
+   "end": 3.17,
+   "shout": false,
+   "wordStarts": [
+    0.0,
+    0.2,
+    0.47,
+    0.65,
+    0.85,
+    1.29,
+    1.59,
+    1.89,
+    2.35
+   ]
+  },
+  {
+   "text": "There’s a door in your house that you’ve never seen before.",
+   "start": 3.79,
+   "end": 6.58,
+   "shout": false,
+   "wordStarts": [
+    3.79,
+    3.97,
+    4.01,
+    4.51,
+    4.58,
+    4.72,
+    5.09,
+    5.21,
+    5.39,
+    5.73,
+    6.07
+   ]
+  },
+  {
+   "text": "You’re sure it wasn’t there yesterday.",
+   "start": 7.14,
+   "end": 8.88,
+   "shout": false,
+   "wordStarts": [
+    7.14,
+    7.25,
+    7.69,
+    7.75,
+    8.08,
+    8.24
+   ]
+  },
+  {
+   "text": "You slowly approach it and turn the handle.",
+   "start": 9.5,
+   "end": 12.0,
+   "shout": false,
+   "wordStarts": [
+    9.5,
+    9.6,
+    10.15,
+    10.6,
+    10.95,
+    11.12,
+    11.39,
+    11.51
+   ]
+  },
+  {
+   "text": "On the other side…",
+   "start": 12.65,
+   "end": 13.68,
+   "shout": false,
+   "wordStarts": [
+    12.65,
+    12.76,
+    12.9,
+    13.08
+   ]
+  },
+  {
+   "text": "It’s your house.",
+   "start": 14.28,
+   "end": 15.09,
+   "shout": false,
+   "wordStarts": [
+    14.28,
+    14.43,
+    14.56
+   ]
+  },
+  {
+   "text": "But something feels different.",
+   "start": 15.6,
+   "end": 17.45,
+   "shout": false,
+   "wordStarts": [
+    15.6,
+    15.77,
+    16.2,
+    16.9
+   ]
+  },
+  {
+   "text": "Everything looks newer. The furniture, the walls, even the pictures.",
+   "start": 18.01,
+   "end": 22.51,
+   "shout": false,
+   "wordStarts": [
+    18.01,
+    18.42,
+    18.67,
+    19.67,
+    19.73,
+    20.55,
+    20.65,
+    21.56,
+    21.77,
+    21.85
+   ]
+  },
+  {
+   "text": "You realize something terrifying.",
+   "start": 23.13,
+   "end": 25.26,
+   "shout": false,
+   "wordStarts": [
+    23.13,
+    23.32,
+    23.88,
+    24.33
+   ]
+  },
+  {
+   "text": "This is your house… in the future.",
+   "start": 25.88,
+   "end": 28.79,
+   "shout": false,
+   "wordStarts": [
+    25.88,
+    26.26,
+    26.53,
+    26.85,
+    27.83,
+    27.95,
+    28.03
+   ]
+  },
+  {
+   "text": "You decide to step outside and see what’s changed.",
+   "start": 29.37,
+   "end": 32.03,
+   "shout": false,
+   "wordStarts": [
+    29.37,
+    29.46,
+    29.81,
+    29.89,
+    30.22,
+    30.84,
+    30.97,
+    31.18,
+    31.47
+   ]
+  },
+  {
+   "text": "But the moment you open the front door…",
+   "start": 32.51,
+   "end": 34.44,
+   "shout": false,
+   "wordStarts": [
+    32.51,
+    32.65,
+    32.73,
+    33.17,
+    33.35,
+    33.59,
+    33.65,
+    34.0
+   ]
+  },
+  {
+   "text": "You’re standing in the middle of a dark forest.",
+   "start": 34.97,
+   "end": 37.55,
+   "shout": false,
+   "wordStarts": [
+    34.97,
+    35.07,
+    35.67,
+    35.78,
+    35.86,
+    36.29,
+    36.39,
+    36.44,
+    36.94
+   ]
+  },
+  {
+   "text": "It’s nighttime.",
+   "start": 38.02,
+   "end": 38.85,
+   "shout": false,
+   "wordStarts": [
+    38.02,
+    38.21
+   ]
+  },
+  {
+   "text": "You hear wolves howling somewhere in the distance.",
+   "start": 39.42,
+   "end": 41.98,
+   "shout": false,
+   "wordStarts": [
+    39.42,
+    39.54,
+    39.69,
+    40.29,
+    40.81,
+    41.23,
+    41.32,
+    41.4
+   ]
+  },
+  {
+   "text": "You look around, trying to figure out where you are.",
+   "start": 42.57,
+   "end": 45.22,
+   "shout": false,
+   "wordStarts": [
+    42.57,
+    42.69,
+    42.84,
+    43.53,
+    43.82,
+    43.89,
+    44.31,
+    44.44,
+    44.64,
+    44.87
+   ]
+  },
+  {
+   "text": "Something moves between the trees.",
+   "start": 45.77,
+   "end": 47.77,
+   "shout": false,
+   "wordStarts": [
+    45.77,
+    46.28,
+    46.76,
+    47.11,
+    47.19
+   ]
+  },
+  {
+   "text": "You don’t wait to find out what it is.",
+   "start": 48.29,
+   "end": 50.23,
+   "shout": false,
+   "wordStarts": [
+    48.29,
+    48.45,
+    48.81,
+    49.06,
+    49.15,
+    49.47,
+    49.61,
+    49.8,
+    49.88
+   ]
+  },
+  {
+   "text": "You rush back through the door.",
+   "start": 50.53,
+   "end": 52.05,
+   "shout": false,
+   "wordStarts": [
+    50.53,
+    50.8,
+    51.08,
+    51.37,
+    51.53,
+    51.62
+   ]
+  },
+  {
+   "text": "But this time…",
+   "start": 52.54,
+   "end": 53.37,
+   "shout": false,
+   "wordStarts": [
+    52.54,
+    52.72,
+    52.96
+   ]
+  },
+  {
+   "text": "You’re not home.",
+   "start": 53.85,
+   "end": 54.65,
+   "shout": false,
+   "wordStarts": [
+    53.85,
+    53.96,
+    54.23
+   ]
+  },
+  {
+   "text": "You’re standing in the middle of a massive snowstorm.",
+   "start": 55.28,
+   "end": 58.15,
+   "shout": false,
+   "wordStarts": [
+    55.28,
+    55.39,
+    55.94,
+    56.04,
+    56.12,
+    56.53,
+    56.61,
+    56.68,
+    57.29
+   ]
+  },
+  {
+   "text": "You can barely see anything.",
+   "start": 58.54,
+   "end": 60.19,
+   "shout": false,
+   "wordStarts": [
+    58.54,
+    58.62,
+    58.83,
+    59.26,
+    59.7
+   ]
+  },
+  {
+   "text": "The wind is so strong that you struggle to keep your eyes open.",
+   "start": 60.2,
+   "end": 64.03,
+   "shout": false,
+   "wordStarts": [
+    60.2,
+    60.77,
+    61.17,
+    61.28,
+    61.64,
+    62.19,
+    62.29,
+    62.38,
+    62.93,
+    63.04,
+    63.26,
+    63.42,
+    63.68
+   ]
+  },
+  {
+   "text": "Then you notice a dog standing in front of you.",
+   "start": 64.58,
+   "end": 67.15,
+   "shout": false,
+   "wordStarts": [
+    64.58,
+    65.15,
+    65.27,
+    65.56,
+    65.61,
+    66.13,
+    66.56,
+    66.64,
+    66.89,
+    66.99
+   ]
+  },
+  {
+   "text": "It looks directly at you.",
+   "start": 67.73,
+   "end": 69.27,
+   "shout": false,
+   "wordStarts": [
+    67.73,
+    67.86,
+    68.24,
+    68.89,
+    69.07
+   ]
+  },
+  {
+   "text": "Then slowly starts walking away.",
+   "start": 69.77,
+   "end": 72.32,
+   "shout": false,
+   "wordStarts": [
+    69.77,
+    70.34,
+    70.95,
+    71.37,
+    71.85
+   ]
+  },
+  {
+   "text": "Almost as if it’s telling you to follow it.",
+   "start": 72.86,
+   "end": 75.11,
+   "shout": false,
+   "wordStarts": [
+    72.86,
+    73.33,
+    73.46,
+    73.58,
+    73.77,
+    74.16,
+    74.3,
+    74.41,
+    74.95
+   ]
+  },
+  {
+   "text": "You decide to trust it.",
+   "start": 75.66,
+   "end": 76.89,
+   "shout": false,
+   "wordStarts": [
+    75.66,
+    75.79,
+    76.21,
+    76.31,
+    76.7
+   ]
+  },
+  {
+   "text": "You follow the dog through the snow.",
+   "start": 77.32,
+   "end": 79.18,
+   "shout": false,
+   "wordStarts": [
+    77.32,
+    77.43,
+    77.83,
+    77.94,
+    78.3,
+    78.59,
+    78.67
+   ]
+  },
+  {
+   "text": "But suddenly…",
+   "start": 79.67,
+   "end": 80.44,
+   "shout": false,
+   "wordStarts": [
+    79.67,
+    79.82
+   ]
+  },
+  {
+   "text": "It’s gone.",
+   "start": 80.88,
+   "end": 81.51,
+   "shout": false,
+   "wordStarts": [
+    80.88,
+    81.04
+   ]
+  },
+  {
+   "text": "You look around.",
+   "start": 82.06,
+   "end": 82.81,
+   "shout": false,
+   "wordStarts": [
+    82.06,
+    82.16,
+    82.32
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "start": 83.27,
+   "end": 83.75,
+   "shout": false,
+   "wordStarts": [
+    83.27
+   ]
+  },
+  {
+   "text": "You try following its footprints, hoping they’ll lead you back.",
+   "start": 84.33,
+   "end": 87.24,
+   "shout": false,
+   "wordStarts": [
+    84.33,
+    84.42,
+    84.65,
+    85.11,
+    85.27,
+    86.01,
+    86.39,
+    86.55,
+    86.75,
+    86.85
+   ]
+  },
+  {
+   "text": "But the snow is covering everything.",
+   "start": 87.62,
+   "end": 89.75,
+   "shout": false,
+   "wordStarts": [
+    87.62,
+    87.77,
+    87.85,
+    88.37,
+    88.54,
+    89.16
+   ]
+  },
+  {
+   "text": "You lose your balance and fall.",
+   "start": 90.29,
+   "end": 92.0,
+   "shout": false,
+   "wordStarts": [
+    90.29,
+    90.42,
+    90.68,
+    90.78,
+    91.33,
+    91.48
+   ]
+  },
+  {
+   "text": "As you get back up…",
+   "start": 92.5,
+   "end": 93.45,
+   "shout": false,
+   "wordStarts": [
+    92.5,
+    92.61,
+    92.68,
+    92.85,
+    93.11
+   ]
+  },
+  {
+   "text": "You hear something.",
+   "start": 93.85,
+   "end": 94.67,
+   "shout": false,
+   "wordStarts": [
+    93.85,
+    93.96,
+    94.23
+   ]
+  },
+  {
+   "text": "A strange, deep scream coming from somewhere nearby.",
+   "start": 95.16,
+   "end": 98.83,
+   "shout": false,
+   "wordStarts": [
+    95.16,
+    95.21,
+    96.01,
+    96.46,
+    97.25,
+    97.57,
+    97.75,
+    98.22
+   ]
+  },
+  {
+   "text": "You look into the distance.",
+   "start": 99.4,
+   "end": 100.61,
+   "shout": false,
+   "wordStarts": [
+    99.4,
+    99.52,
+    99.75,
+    99.92,
+    100.02
+   ]
+  },
+  {
+   "text": "Something is standing in the snow.",
+   "start": 101.02,
+   "end": 103.07,
+   "shout": false,
+   "wordStarts": [
+    101.02,
+    101.64,
+    101.75,
+    102.36,
+    102.45,
+    102.52
+   ]
+  },
+  {
+   "text": "It’s white, with incredibly long arms, short legs, and a strangely shaped head.",
+   "start": 103.57,
+   "end": 109.03,
+   "shout": false,
+   "wordStarts": [
+    103.57,
+    103.71,
+    104.38,
+    104.57,
+    105.25,
+    105.65,
+    106.27,
+    106.65,
+    107.34,
+    107.45,
+    107.49,
+    108.16,
+    108.63
+   ]
+  },
+  {
+   "text": "You can’t make out its face.",
+   "start": 109.58,
+   "end": 110.94,
+   "shout": false,
+   "wordStarts": [
+    109.58,
+    109.66,
+    109.95,
+    110.17,
+    110.3,
+    110.47
+   ]
+  },
+  {
+   "text": "Then it stands up.",
+   "start": 111.41,
+   "end": 112.98,
+   "shout": false,
+   "wordStarts": [
+    111.41,
+    111.95,
+    112.09,
+    112.69
+   ]
+  },
+  {
+   "text": "And starts running towards you.",
+   "start": 113.32,
+   "end": 114.87,
+   "shout": false,
+   "wordStarts": [
+    113.32,
+    113.46,
+    113.84,
+    114.28,
+    114.71
+   ]
+  },
+  {
+   "text": "You turn around and run as fast as you can.",
+   "start": 115.35,
+   "end": 117.85,
+   "shout": false,
+   "wordStarts": [
+    115.35,
+    115.47,
+    115.74,
+    116.11,
+    116.4,
+    116.65,
+    116.87,
+    117.31,
+    117.42,
+    117.5
+   ]
+  },
+  {
+   "text": "You can hear its footsteps getting closer.",
+   "start": 118.33,
+   "end": 120.38,
+   "shout": false,
+   "wordStarts": [
+    118.33,
+    118.41,
+    118.53,
+    118.85,
+    118.99,
+    119.53,
+    119.76
+   ]
+  },
+  {
+   "text": "Finally, you spot the door.",
+   "start": 120.75,
+   "end": 122.38,
+   "shout": false,
+   "wordStarts": [
+    120.75,
+    121.28,
+    121.52,
+    121.88,
+    121.97
+   ]
+  },
+  {
+   "text": "You reach for the handle.",
+   "start": 122.7,
+   "end": 123.76,
+   "shout": false,
+   "wordStarts": [
+    122.7,
+    122.84,
+    123.12,
+    123.22,
+    123.34
+   ]
+  },
+  {
+   "text": "But it’s completely frozen.",
+   "start": 123.77,
+   "end": 125.54,
+   "shout": false,
+   "wordStarts": [
+    123.77,
+    124.19,
+    124.32,
+    124.95
+   ]
+  },
+  {
+   "text": "You desperately try turning it.",
+   "start": 126.03,
+   "end": 127.61,
+   "shout": false,
+   "wordStarts": [
+    126.03,
+    126.13,
+    126.8,
+    127.07,
+    127.42
+   ]
+  },
+  {
+   "text": "Your hands keep slipping.",
+   "start": 127.84,
+   "end": 129.13,
+   "shout": false,
+   "wordStarts": [
+    127.84,
+    128.01,
+    128.41,
+    128.62
+   ]
+  },
+  {
+   "text": "You blow warm air onto the handle and rub it with your hands.",
+   "start": 129.61,
+   "end": 132.61,
+   "shout": false,
+   "wordStarts": [
+    129.61,
+    129.74,
+    130.03,
+    130.4,
+    130.7,
+    130.9,
+    130.99,
+    131.44,
+    131.67,
+    131.84,
+    131.92,
+    132.08,
+    132.2
+   ]
+  },
+  {
+   "text": "Come on…",
+   "start": 132.97,
+   "end": 133.66,
+   "shout": false,
+   "wordStarts": [
+    132.97,
+    133.32
+   ]
+  },
+  {
+   "text": "COME ON!",
+   "start": 133.67,
+   "end": 134.73,
+   "shout": true,
+   "wordStarts": [
+    133.67,
+    134.33
+   ]
+  },
+  {
+   "text": "Just as the creature gets closer…",
+   "start": 135.28,
+   "end": 137.08,
+   "shout": false,
+   "wordStarts": [
+    135.28,
+    135.7,
+    135.81,
+    135.9,
+    136.29,
+    136.54
+   ]
+  },
+  {
+   "text": "The handle finally moves.",
+   "start": 137.43,
+   "end": 139.04,
+   "shout": false,
+   "wordStarts": [
+    137.43,
+    137.52,
+    137.94,
+    138.51
+   ]
+  },
+  {
+   "text": "You throw the door open and jump inside.",
+   "start": 139.3,
+   "end": 141.7,
+   "shout": false,
+   "wordStarts": [
+    139.3,
+    139.48,
+    139.86,
+    139.95,
+    140.24,
+    140.54,
+    140.75,
+    141.08
+   ]
+  },
+  {
+   "text": "You find yourself inside another house.",
+   "start": 142.24,
+   "end": 144.55,
+   "shout": false,
+   "wordStarts": [
+    142.24,
+    142.33,
+    142.64,
+    143.1,
+    143.64,
+    144.06
+   ]
+  },
+  {
+   "text": "But there’s something seriously wrong with this place.",
+   "start": 144.9,
+   "end": 147.55,
+   "shout": false,
+   "wordStarts": [
+    144.9,
+    145.05,
+    145.21,
+    145.63,
+    146.42,
+    146.79,
+    146.93,
+    147.13
+   ]
+  },
+  {
+   "text": "There’s absolutely nothing inside.",
+   "start": 147.99,
+   "end": 150.31,
+   "shout": false,
+   "wordStarts": [
+    147.99,
+    148.21,
+    148.96,
+    149.61
+   ]
+  },
+  {
+   "text": "No furniture.",
+   "start": 150.67,
+   "end": 151.67,
+   "shout": false,
+   "wordStarts": [
+    150.67,
+    150.8
+   ]
+  },
+  {
+   "text": "No decorations.",
+   "start": 151.68,
+   "end": 152.67,
+   "shout": false,
+   "wordStarts": [
+    151.68,
+    151.82
+   ]
+  },
+  {
+   "text": "Not even a single light.",
+   "start": 152.93,
+   "end": 154.31,
+   "shout": false,
+   "wordStarts": [
+    152.93,
+    153.1,
+    153.3,
+    153.34,
+    153.88
+   ]
+  },
+  {
+   "text": "Just an old calendar on the wall.",
+   "start": 154.71,
+   "end": 156.59,
+   "shout": false,
+   "wordStarts": [
+    154.71,
+    154.98,
+    155.08,
+    155.4,
+    155.99,
+    156.09,
+    156.15
+   ]
+  },
+  {
+   "text": "It says 1971.",
+   "start": 157.05,
+   "end": 159.32,
+   "shout": false,
+   "wordStarts": [
+    157.05,
+    157.15,
+    158.4
+   ]
+  },
+  {
+   "text": "You slowly walk towards the window.",
+   "start": 159.88,
+   "end": 161.86,
+   "shout": false,
+   "wordStarts": [
+    159.88,
+    159.99,
+    160.54,
+    160.91,
+    161.27,
+    161.34
+   ]
+  },
+  {
+   "text": "And look outside.",
+   "start": 162.09,
+   "end": 163.07,
+   "shout": false,
+   "wordStarts": [
+    162.09,
+    162.23,
+    162.43
+   ]
+  },
+  {
+   "text": "Your heart drops.",
+   "start": 163.64,
+   "end": 164.9,
+   "shout": false,
+   "wordStarts": [
+    163.64,
+    163.82,
+    164.28
+   ]
+  },
+  {
+   "text": "There’s nothing out there.",
+   "start": 165.42,
+   "end": 166.69,
+   "shout": false,
+   "wordStarts": [
+    165.42,
+    165.63,
+    166.14,
+    166.36
+   ]
+  },
+  {
+   "text": "No streets.",
+   "start": 167.05,
+   "end": 167.87,
+   "shout": false,
+   "wordStarts": [
+    167.05,
+    167.17
+   ]
+  },
+  {
+   "text": "No buildings.",
+   "start": 168.07,
+   "end": 168.92,
+   "shout": false,
+   "wordStarts": [
+    168.07,
+    168.2
+   ]
+  },
+  {
+   "text": "No sky.",
+   "start": 169.16,
+   "end": 169.96,
+   "shout": false,
+   "wordStarts": [
+    169.16,
+    169.31
+   ]
+  },
+  {
+   "text": "Just an endless black void.",
+   "start": 170.39,
+   "end": 172.85,
+   "shout": false,
+   "wordStarts": [
+    170.39,
+    170.77,
+    171.09,
+    171.66,
+    172.28
+   ]
+  },
+  {
+   "text": "You step away from the window and look around.",
+   "start": 173.03,
+   "end": 175.47,
+   "shout": false,
+   "wordStarts": [
+    173.03,
+    173.12,
+    173.44,
+    173.71,
+    173.92,
+    173.99,
+    174.63,
+    174.78,
+    174.97
+   ]
+  },
+  {
+   "text": "You find another door.",
+   "start": 176.2,
+   "end": 177.36,
+   "shout": false,
+   "wordStarts": [
+    176.2,
+    176.28,
+    176.57,
+    176.97
+   ]
+  },
+  {
+   "text": "You have no idea where it leads.",
+   "start": 177.97,
+   "end": 180.01,
+   "shout": false,
+   "wordStarts": [
+    177.97,
+    178.08,
+    178.27,
+    178.74,
+    179.18,
+    179.42,
+    179.53
+   ]
+  },
+  {
+   "text": "But staying here isn’t an option.",
+   "start": 180.6,
+   "end": 182.54,
+   "shout": false,
+   "wordStarts": [
+    180.6,
+    180.72,
+    181.14,
+    181.6,
+    182.06,
+    182.16
+   ]
+  },
+  {
+   "text": "You take a deep breath and open it.",
+   "start": 183.49,
+   "end": 185.7,
+   "shout": false,
+   "wordStarts": [
+    183.49,
+    183.57,
+    183.8,
+    183.84,
+    184.2,
+    185.0,
+    185.21,
+    185.52
+   ]
+  },
+  {
+   "text": "This time, you see something you never expected.",
+   "start": 186.54,
+   "end": 189.61,
+   "shout": false,
+   "wordStarts": [
+    186.54,
+    186.84,
+    187.5,
+    187.64,
+    187.83,
+    188.29,
+    188.64,
+    188.98
+   ]
+  },
+  {
+   "text": "A park.",
+   "start": 190.25,
+   "end": 190.94,
+   "shout": false,
+   "wordStarts": [
+    190.25,
+    190.33
+   ]
+  },
+  {
+   "text": "There’s a man sitting on a bench with a little child beside him.",
+   "start": 191.68,
+   "end": 194.86,
+   "shout": false,
+   "wordStarts": [
+    191.68,
+    191.86,
+    191.9,
+    192.33,
+    192.68,
+    192.79,
+    192.84,
+    193.34,
+    193.51,
+    193.55,
+    193.81,
+    194.26,
+    194.65
+   ]
+  },
+  {
+   "text": "You walk closer.",
+   "start": 195.61,
+   "end": 196.54,
+   "shout": false,
+   "wordStarts": [
+    195.61,
+    195.73,
+    195.98
+   ]
+  },
+  {
+   "text": "Then you realize…",
+   "start": 197.18,
+   "end": 198.22,
+   "shout": false,
+   "wordStarts": [
+    197.18,
+    197.43,
+    197.6
+   ]
+  },
+  {
+   "text": "The man is you.",
+   "start": 198.84,
+   "end": 200.42,
+   "shout": false,
+   "wordStarts": [
+    198.84,
+    199.01,
+    199.52,
+    199.9
+   ]
+  },
+  {
+   "text": "But you’re much older.",
+   "start": 200.93,
+   "end": 202.23,
+   "shout": false,
+   "wordStarts": [
+    200.93,
+    201.1,
+    201.22,
+    201.72
+   ]
+  },
+  {
+   "text": "Probably in your thirties.",
+   "start": 202.54,
+   "end": 203.86,
+   "shout": false,
+   "wordStarts": [
+    202.54,
+    203.04,
+    203.13,
+    203.23
+   ]
+  },
+  {
+   "text": "And the child sitting beside you is your own kid.",
+   "start": 204.38,
+   "end": 207.18,
+   "shout": false,
+   "wordStarts": [
+    204.38,
+    204.48,
+    204.55,
+    204.98,
+    205.29,
+    205.75,
+    206.06,
+    206.22,
+    206.4,
+    206.7
+   ]
+  },
+  {
+   "text": "You try talking to them.",
+   "start": 207.93,
+   "end": 209.1,
+   "shout": false,
+   "wordStarts": [
+    207.93,
+    208.02,
+    208.27,
+    208.69,
+    208.84
+   ]
+  },
+  {
+   "text": "No response.",
+   "start": 209.73,
+   "end": 210.51,
+   "shout": false,
+   "wordStarts": [
+    209.73,
+    209.84
+   ]
+  },
+  {
+   "text": "You wave your hand in front of their faces.",
+   "start": 211.18,
+   "end": 213.04,
+   "shout": false,
+   "wordStarts": [
+    211.18,
+    211.29,
+    211.53,
+    211.65,
+    211.99,
+    212.09,
+    212.3,
+    212.36,
+    212.46
+   ]
+  },
+  {
+   "text": "Nothing.",
+   "start": 213.62,
+   "end": 214.02,
+   "shout": false,
+   "wordStarts": [
+    213.62
+   ]
+  },
+  {
+   "text": "You try touching your older self.",
+   "start": 214.88,
+   "end": 216.48,
+   "shout": false,
+   "wordStarts": [
+    214.88,
+    214.98,
+    215.21,
+    215.67,
+    215.84,
+    216.08
+   ]
+  },
+  {
+   "text": "But your hand passes straight through him.",
+   "start": 216.93,
+   "end": 219.13,
+   "shout": false,
+   "wordStarts": [
+    216.93,
+    217.09,
+    217.21,
+    217.7,
+    218.11,
+    218.58,
+    218.93
+   ]
+  },
+  {
+   "text": "They can’t see you.",
+   "start": 219.78,
+   "end": 220.83,
+   "shout": false,
+   "wordStarts": [
+    219.78,
+    219.88,
+    220.27,
+    220.55
+   ]
+  },
+  {
+   "text": "Suddenly, the sky turns completely red.",
+   "start": 221.64,
+   "end": 224.71,
+   "shout": false,
+   "wordStarts": [
+    221.64,
+    222.28,
+    222.52,
+    223.0,
+    223.38,
+    224.18
+   ]
+  },
+  {
+   "text": "You look back at the bench.",
+   "start": 225.34,
+   "end": 226.51,
+   "shout": false,
+   "wordStarts": [
+    225.34,
+    225.47,
+    225.66,
+    225.9,
+    225.98,
+    226.06
+   ]
+  },
+  {
+   "text": "And both of them are gone.",
+   "start": 226.91,
+   "end": 228.5,
+   "shout": false,
+   "wordStarts": [
+    226.91,
+    227.06,
+    227.43,
+    227.53,
+    227.76,
+    227.95
+   ]
+  },
+  {
+   "text": "You look down.",
+   "start": 229.22,
+   "end": 229.87,
+   "shout": false,
+   "wordStarts": [
+    229.22,
+    229.34,
+    229.51
+   ]
+  },
+  {
+   "text": "You’re disappearing too.",
+   "start": 230.51,
+   "end": 231.73,
+   "shout": false,
+   "wordStarts": [
+    230.51,
+    230.75,
+    231.37
+   ]
+  },
+  {
+   "text": "You panic and rush towards the door.",
+   "start": 232.52,
+   "end": 234.59,
+   "shout": false,
+   "wordStarts": [
+    232.52,
+    232.64,
+    233.19,
+    233.49,
+    233.75,
+    234.13,
+    234.22
+   ]
+  },
+  {
+   "text": "But just before you reach it…",
+   "start": 234.94,
+   "end": 236.34,
+   "shout": false,
+   "wordStarts": [
+    234.94,
+    235.14,
+    235.41,
+    235.71,
+    235.87,
+    236.13
+   ]
+  },
+  {
+   "text": "You notice something written above it.",
+   "start": 236.8,
+   "end": 238.57,
+   "shout": false,
+   "wordStarts": [
+    236.8,
+    237.0,
+    237.31,
+    237.75,
+    238.06,
+    238.37
+   ]
+  },
+  {
+   "text": "LIVES LEFT: 1",
+   "start": 239.25,
+   "end": 241.1,
+   "shout": false,
+   "wordStarts": [
+    239.25,
+    239.72,
+    240.66
+   ]
+  },
+  {
+   "text": "You freeze.",
+   "start": 241.95,
+   "end": 242.7,
+   "shout": false,
+   "wordStarts": [
+    241.95,
+    242.03
+   ]
+  },
+  {
+   "text": "You finally understand.",
+   "start": 243.25,
+   "end": 244.83,
+   "shout": false,
+   "wordStarts": [
+    243.25,
+    243.38,
+    244.05
+   ]
+  },
+  {
+   "text": "You’ve been using up your chances.",
+   "start": 245.36,
+   "end": 247.22,
+   "shout": false,
+   "wordStarts": [
+    245.36,
+    245.55,
+    245.73,
+    246.22,
+    246.43,
+    246.55
+   ]
+  },
+  {
+   "text": "And this is your last one.",
+   "start": 247.63,
+   "end": 249.47,
+   "shout": false,
+   "wordStarts": [
+    247.63,
+    247.9,
+    248.35,
+    248.56,
+    248.69,
+    249.16
+   ]
+  },
+  {
+   "text": "You take a deep breath.",
+   "start": 250.33,
+   "end": 251.56,
+   "shout": false,
+   "wordStarts": [
+    250.33,
+    250.42,
+    250.65,
+    250.71,
+    251.08
+   ]
+  },
+  {
+   "text": "There’s no other choice.",
+   "start": 252.15,
+   "end": 253.42,
+   "shout": false,
+   "wordStarts": [
+    252.15,
+    252.38,
+    252.74,
+    252.91
+   ]
+  },
+  {
+   "text": "You turn the handle.",
+   "start": 254.16,
+   "end": 255.26,
+   "shout": false,
+   "wordStarts": [
+    254.16,
+    254.28,
+    254.65,
+    254.72
+   ]
+  },
+  {
+   "text": "You step through.",
+   "start": 256.14,
+   "end": 257.14,
+   "shout": false,
+   "wordStarts": [
+    256.14,
+    256.26,
+    256.59
+   ]
+  },
+  {
+   "text": "And suddenly…",
+   "start": 257.68,
+   "end": 258.51,
+   "shout": false,
+   "wordStarts": [
+    257.68,
+    257.81
+   ]
+  },
+  {
+   "text": "You’re back in the snowstorm.",
+   "start": 259.09,
+   "end": 260.4,
+   "shout": false,
+   "wordStarts": [
+    259.09,
+    259.22,
+    259.58,
+    259.68,
+    259.74
+   ]
+  },
+  {
+   "text": "The same creature.",
+   "start": 260.41,
+   "end": 262.1,
+   "shout": false,
+   "wordStarts": [
+    260.41,
+    261.01,
+    261.49
+   ]
+  },
+  {
+   "text": "The same freezing wind.",
+   "start": 262.35,
+   "end": 264.04,
+   "shout": false,
+   "wordStarts": [
+    262.35,
+    262.45,
+    262.92,
+    263.61
+   ]
+  },
+  {
+   "text": "The same place.",
+   "start": 264.32,
+   "end": 265.46,
+   "shout": false,
+   "wordStarts": [
+    264.32,
+    264.42,
+    264.87
+   ]
+  },
+  {
+   "text": "You look above the door.",
+   "start": 266.17,
+   "end": 267.3,
+   "shout": false,
+   "wordStarts": [
+    266.17,
+    266.31,
+    266.5,
+    266.79,
+    266.87
+   ]
+  },
+  {
+   "text": "LIVES LEFT: 0",
+   "start": 267.84,
+   "end": 269.59,
+   "shout": false,
+   "wordStarts": [
+    267.84,
+    268.2,
+    268.98
+   ]
+  },
+  {
+   "text": "NO.",
+   "start": 270.04,
+   "end": 270.47,
+   "shout": true,
+   "wordStarts": [
+    270.04
+   ]
+  },
+  {
+   "text": "NO, NO, NO!",
+   "start": 270.85,
+   "end": 272.17,
+   "shout": true,
+   "wordStarts": [
+    270.85,
+    271.18,
+    271.52
+   ]
+  },
+  {
+   "text": "You grab the handle and turn it repeatedly.",
+   "start": 272.57,
+   "end": 274.75,
+   "shout": false,
+   "wordStarts": [
+    272.57,
+    272.67,
+    272.98,
+    273.08,
+    273.48,
+    273.63,
+    273.93,
+    274.02
+   ]
+  },
+  {
+   "text": "It won’t open.",
+   "start": 275.17,
+   "end": 276.0,
+   "shout": false,
+   "wordStarts": [
+    275.17,
+    275.26,
+    275.58
+   ]
+  },
+  {
+   "text": "You start banging on the door.",
+   "start": 276.44,
+   "end": 277.94,
+   "shout": false,
+   "wordStarts": [
+    276.44,
+    276.54,
+    276.82,
+    277.32,
+    277.44,
+    277.52
+   ]
+  },
+  {
+   "text": "PLEASE!",
+   "start": 278.2,
+   "end": 278.8,
+   "shout": true,
+   "wordStarts": [
+    278.2
+   ]
+  },
+  {
+   "text": "OPEN!",
+   "start": 278.81,
+   "end": 279.58,
+   "shout": true,
+   "wordStarts": [
+    278.81
+   ]
+  },
+  {
+   "text": "You hit it one last time.",
+   "start": 280.01,
+   "end": 281.52,
+   "shout": false,
+   "wordStarts": [
+    280.01,
+    280.17,
+    280.3,
+    280.41,
+    280.75,
+    281.1
+   ]
+  },
+  {
+   "text": "And suddenly…",
+   "start": 281.9,
+   "end": 282.67,
+   "shout": false,
+   "wordStarts": [
+    281.9,
+    282.03
+   ]
+  },
+  {
+   "text": "The entire door turns into cardboard and gets blown away by the wind.",
+   "start": 283.1,
+   "end": 287.34,
+   "shout": false,
+   "wordStarts": [
+    283.1,
+    283.24,
+    283.82,
+    284.23,
+    284.59,
+    284.76,
+    285.45,
+    285.69,
+    285.88,
+    286.3,
+    286.66,
+    286.81,
+    286.89
+   ]
+  },
+  {
+   "text": "You stand there.",
+   "start": 288.01,
+   "end": 288.86,
+   "shout": false,
+   "wordStarts": [
+    288.01,
+    288.1,
+    288.55
+   ]
+  },
+  {
+   "text": "Completely alone.",
+   "start": 289.27,
+   "end": 290.55,
+   "shout": false,
+   "wordStarts": [
+    289.27,
+    290.03
+   ]
+  },
+  {
+   "text": "Your hands are shaking.",
+   "start": 291.17,
+   "end": 292.45,
+   "shout": false,
+   "wordStarts": [
+    291.17,
+    291.26,
+    291.75,
+    291.79
+   ]
+  },
+  {
+   "text": "You have nowhere to go.",
+   "start": 293.05,
+   "end": 294.38,
+   "shout": false,
+   "wordStarts": [
+    293.05,
+    293.12,
+    293.32,
+    293.84,
+    293.97
+   ]
+  },
+  {
+   "text": "Then…",
+   "start": 295.0,
+   "end": 295.35,
+   "shout": false,
+   "wordStarts": [
+    295.0
+   ]
+  },
+  {
+   "text": "You hear something.",
+   "start": 295.87,
+   "end": 296.59,
+   "shout": false,
+   "wordStarts": [
+    295.87,
+    295.97,
+    296.21
+   ]
+  },
+  {
+   "text": "A dog barking.",
+   "start": 297.23,
+   "end": 298.16,
+   "shout": false,
+   "wordStarts": [
+    297.23,
+    297.3,
+    297.76
+   ]
+  },
+  {
+   "text": "Could it be the same dog?",
+   "start": 298.91,
+   "end": 300.18,
+   "shout": false,
+   "wordStarts": [
+    298.91,
+    299.05,
+    299.14,
+    299.28,
+    299.37,
+    299.82
+   ]
+  },
+  {
+   "text": "You start following the sound.",
+   "start": 300.77,
+   "end": 302.27,
+   "shout": false,
+   "wordStarts": [
+    300.77,
+    300.87,
+    301.18,
+    301.69,
+    301.77
+   ]
+  },
+  {
+   "text": "The blizzard makes it almost impossible to hear anything.",
+   "start": 302.8,
+   "end": 305.71,
+   "shout": false,
+   "wordStarts": [
+    302.8,
+    302.86,
+    303.34,
+    303.58,
+    303.65,
+    304.03,
+    304.71,
+    304.82,
+    305.1
+   ]
+  },
+  {
+   "text": "But eventually…",
+   "start": 306.19,
+   "end": 307.02,
+   "shout": false,
+   "wordStarts": [
+    306.19,
+    306.31
+   ]
+  },
+  {
+   "text": "You see it.",
+   "start": 307.53,
+   "end": 308.16,
+   "shout": false,
+   "wordStarts": [
+    307.53,
+    307.61,
+    307.93
+   ]
+  },
+  {
+   "text": "It’s the dog.",
+   "start": 308.65,
+   "end": 309.5,
+   "shout": false,
+   "wordStarts": [
+    308.65,
+    308.86,
+    308.96
+   ]
+  },
+  {
+   "text": "The same one that guided you earlier.",
+   "start": 309.87,
+   "end": 311.83,
+   "shout": false,
+   "wordStarts": [
+    309.87,
+    309.98,
+    310.43,
+    310.63,
+    310.74,
+    311.16,
+    311.32
+   ]
+  },
+  {
+   "text": "You run towards it and kneel down.",
+   "start": 312.36,
+   "end": 314.14,
+   "shout": false,
+   "wordStarts": [
+    312.36,
+    312.57,
+    312.83,
+    313.19,
+    313.34,
+    313.47,
+    313.81
+   ]
+  },
+  {
+   "text": "You pet it.",
+   "start": 314.66,
+   "end": 315.25,
+   "shout": false,
+   "wordStarts": [
+    314.66,
+    314.75,
+    315.09
+   ]
+  },
+  {
+   "text": "For the first time in what feels like days…",
+   "start": 315.81,
+   "end": 318.39,
+   "shout": false,
+   "wordStarts": [
+    315.81,
+    315.93,
+    316.02,
+    316.52,
+    316.88,
+    316.98,
+    317.12,
+    317.52,
+    317.85
+   ]
+  },
+  {
+   "text": "You feel safe.",
+   "start": 318.93,
+   "end": 319.98,
+   "shout": false,
+   "wordStarts": [
+    318.93,
+    319.05,
+    319.37
+   ]
+  },
+  {
+   "text": "The dog starts walking again.",
+   "start": 320.58,
+   "end": 322.08,
+   "shout": false,
+   "wordStarts": [
+    320.58,
+    320.65,
+    321.04,
+    321.36,
+    321.75
+   ]
+  },
+  {
+   "text": "You immediately follow.",
+   "start": 322.56,
+   "end": 323.8,
+   "shout": false,
+   "wordStarts": [
+    322.56,
+    322.72,
+    323.31
+   ]
+  },
+  {
+   "text": "You know you can’t afford to lose it this time.",
+   "start": 324.24,
+   "end": 326.62,
+   "shout": false,
+   "wordStarts": [
+    324.24,
+    324.49,
+    324.73,
+    324.87,
+    325.21,
+    325.58,
+    325.67,
+    325.96,
+    326.07,
+    326.28
+   ]
+  },
+  {
+   "text": "Suddenly, the dog stops.",
+   "start": 327.18,
+   "end": 328.93,
+   "shout": false,
+   "wordStarts": [
+    327.18,
+    327.97,
+    328.06,
+    328.35
+   ]
+  },
+  {
+   "text": "You look around.",
+   "start": 329.44,
+   "end": 330.19,
+   "shout": false,
+   "wordStarts": [
+    329.44,
+    329.53,
+    329.7
+   ]
+  },
+  {
+   "text": "You can’t see anything through the snow.",
+   "start": 330.73,
+   "end": 332.62,
+   "shout": false,
+   "wordStarts": [
+    330.73,
+    330.8,
+    331.07,
+    331.39,
+    331.86,
+    332.03,
+    332.12
+   ]
+  },
+  {
+   "text": "Then you hear a terrifying scream.",
+   "start": 333.15,
+   "end": 335.53,
+   "shout": false,
+   "wordStarts": [
+    333.15,
+    333.73,
+    333.86,
+    334.09,
+    334.13,
+    334.96
+   ]
+  },
+  {
+   "text": "IT’S COMING!",
+   "start": 335.96,
+   "end": 336.61,
+   "shout": true,
+   "wordStarts": [
+    335.96,
+    336.15
+   ]
+  },
+  {
+   "text": "The dog starts running.",
+   "start": 337.12,
+   "end": 338.26,
+   "shout": false,
+   "wordStarts": [
+    337.12,
+    337.21,
+    337.56,
+    337.89
+   ]
+  },
+  {
+   "text": "You run after it.",
+   "start": 338.64,
+   "end": 339.66,
+   "shout": false,
+   "wordStarts": [
+    338.64,
+    338.94,
+    339.12,
+    339.5
+   ]
+  },
+  {
+   "text": "The ground begins shaking.",
+   "start": 339.96,
+   "end": 341.36,
+   "shout": false,
+   "wordStarts": [
+    339.96,
+    340.08,
+    340.57,
+    340.85
+   ]
+  },
+  {
+   "text": "The creature is getting closer.",
+   "start": 341.37,
+   "end": 343.23,
+   "shout": false,
+   "wordStarts": [
+    341.37,
+    341.85,
+    342.31,
+    342.42,
+    342.63
+   ]
+  },
+  {
+   "text": "Much closer.",
+   "start": 343.7,
+   "end": 344.54,
+   "shout": false,
+   "wordStarts": [
+    343.7,
+    343.97
+   ]
+  },
+  {
+   "text": "It looks enormous now.",
+   "start": 344.86,
+   "end": 346.21,
+   "shout": false,
+   "wordStarts": [
+    344.86,
+    344.97,
+    345.21,
+    345.96
+   ]
+  },
+  {
+   "text": "Almost fifty meters tall.",
+   "start": 346.22,
+   "end": 348.28,
+   "shout": false,
+   "wordStarts": [
+    346.22,
+    346.91,
+    347.4,
+    347.81
+   ]
+  },
+  {
+   "text": "You can hear its footsteps shaking the entire forest.",
+   "start": 348.64,
+   "end": 351.72,
+   "shout": false,
+   "wordStarts": [
+    348.64,
+    348.73,
+    348.85,
+    349.18,
+    349.32,
+    349.88,
+    350.42,
+    350.54,
+    351.08
+   ]
+  },
+  {
+   "text": "Then…",
+   "start": 352.01,
+   "end": 352.4,
+   "shout": false,
+   "wordStarts": [
+    352.01
+   ]
+  },
+  {
+   "text": "A gigantic snowball flies past you.",
+   "start": 352.41,
+   "end": 355.2,
+   "shout": false,
+   "wordStarts": [
+    352.41,
+    352.82,
+    353.51,
+    354.1,
+    354.59,
+    354.98
+   ]
+  },
+  {
+   "text": "It nearly hits you.",
+   "start": 355.38,
+   "end": 356.53,
+   "shout": false,
+   "wordStarts": [
+    355.38,
+    355.56,
+    355.9,
+    356.26
+   ]
+  },
+  {
+   "text": "The creature is throwing them.",
+   "start": 356.85,
+   "end": 358.32,
+   "shout": false,
+   "wordStarts": [
+    356.85,
+    356.96,
+    357.51,
+    357.65,
+    358.09
+   ]
+  },
+  {
+   "text": "You run even faster.",
+   "start": 358.71,
+   "end": 360.14,
+   "shout": false,
+   "wordStarts": [
+    358.71,
+    358.86,
+    359.09,
+    359.5
+   ]
+  },
+  {
+   "text": "The dog leads you through the storm.",
+   "start": 360.43,
+   "end": 362.17,
+   "shout": false,
+   "wordStarts": [
+    360.43,
+    360.53,
+    360.95,
+    361.31,
+    361.42,
+    361.61,
+    361.69
+   ]
+  },
+  {
+   "text": "And finally…",
+   "start": 362.18,
+   "end": 363.21,
+   "shout": false,
+   "wordStarts": [
+    362.18,
+    362.58
+   ]
+  },
+  {
+   "text": "You see something.",
+   "start": 363.52,
+   "end": 364.31,
+   "shout": false,
+   "wordStarts": [
+    363.52,
+    363.6,
+    363.89
+   ]
+  },
+  {
+   "text": "A door.",
+   "start": 364.84,
+   "end": 365.46,
+   "shout": false,
+   "wordStarts": [
+    364.84,
+    364.91
+   ]
+  },
+  {
+   "text": "With one word written on it.",
+   "start": 365.79,
+   "end": 367.48,
+   "shout": false,
+   "wordStarts": [
+    365.79,
+    365.95,
+    366.32,
+    366.78,
+    367.09,
+    367.27
+   ]
+  },
+  {
+   "text": "HOME.",
+   "start": 367.87,
+   "end": 368.43,
+   "shout": true,
+   "wordStarts": [
+    367.87
+   ]
+  },
+  {
+   "text": "You rush towards it.",
+   "start": 369.07,
+   "end": 370.21,
+   "shout": false,
+   "wordStarts": [
+    369.07,
+    369.3,
+    369.63,
+    370.0
+   ]
+  },
+  {
+   "text": "You grab the handle and open it.",
+   "start": 370.46,
+   "end": 372.08,
+   "shout": false,
+   "wordStarts": [
+    370.46,
+    370.58,
+    370.93,
+    371.01,
+    371.43,
+    371.6,
+    371.88
+   ]
+  },
+  {
+   "text": "But just as you’re about to get inside…",
+   "start": 372.38,
+   "end": 374.29,
+   "shout": false,
+   "wordStarts": [
+    372.38,
+    372.58,
+    372.96,
+    373.06,
+    373.2,
+    373.45,
+    373.54,
+    373.71
+   ]
+  },
+  {
+   "text": "You realize the dog is still outside.",
+   "start": 374.62,
+   "end": 376.96,
+   "shout": false,
+   "wordStarts": [
+    374.62,
+    374.75,
+    375.26,
+    375.35,
+    375.83,
+    375.9,
+    376.3
+   ]
+  },
+  {
+   "text": "You reach back to pull it in.",
+   "start": 377.47,
+   "end": 378.83,
+   "shout": false,
+   "wordStarts": [
+    377.47,
+    377.64,
+    377.9,
+    378.19,
+    378.29,
+    378.54,
+    378.61
+   ]
+  },
+  {
+   "text": "Another enormous snowball flies towards the dog.",
+   "start": 378.84,
+   "end": 382.23,
+   "shout": false,
+   "wordStarts": [
+    378.84,
+    379.74,
+    380.38,
+    380.9,
+    381.42,
+    381.7,
+    381.8
+   ]
+  },
+  {
+   "text": "NO!",
+   "start": 382.43,
+   "end": 383.13,
+   "shout": true,
+   "wordStarts": [
+    382.43
+   ]
+  },
+  {
+   "text": "You turn around and pull the dog away just in time.",
+   "start": 383.46,
+   "end": 386.31,
+   "shout": false,
+   "wordStarts": [
+    383.46,
+    383.56,
+    383.83,
+    384.2,
+    384.38,
+    384.66,
+    384.75,
+    385.0,
+    385.33,
+    385.76,
+    385.88
+   ]
+  },
+  {
+   "text": "But then…",
+   "start": 386.61,
+   "end": 387.19,
+   "shout": false,
+   "wordStarts": [
+    386.61,
+    386.8
+   ]
+  },
+  {
+   "text": "You see the creature.",
+   "start": 387.59,
+   "end": 388.75,
+   "shout": false,
+   "wordStarts": [
+    387.59,
+    387.69,
+    388.04,
+    388.15
+   ]
+  },
+  {
+   "text": "Right behind you.",
+   "start": 389.14,
+   "end": 390.03,
+   "shout": false,
+   "wordStarts": [
+    389.14,
+    389.36,
+    389.79
+   ]
+  },
+  {
+   "text": "It’s almost on top of you.",
+   "start": 390.3,
+   "end": 391.72,
+   "shout": false,
+   "wordStarts": [
+    390.3,
+    390.47,
+    390.94,
+    391.07,
+    391.36,
+    391.48
+   ]
+  },
+  {
+   "text": "You push the dog towards the doorway and try to get inside.",
+   "start": 392.03,
+   "end": 394.99,
+   "shout": false,
+   "wordStarts": [
+    392.03,
+    392.17,
+    392.5,
+    392.6,
+    392.89,
+    393.21,
+    393.3,
+    393.76,
+    393.9,
+    394.21,
+    394.28,
+    394.43
+   ]
+  },
+  {
+   "text": "But the creature reaches out and throws the dog away from the entrance.",
+   "start": 395.27,
+   "end": 398.78,
+   "shout": false,
+   "wordStarts": [
+    395.27,
+    395.43,
+    395.5,
+    395.95,
+    396.46,
+    396.66,
+    396.81,
+    397.3,
+    397.39,
+    397.66,
+    397.97,
+    398.16,
+    398.27
+   ]
+  },
+  {
+   "text": "NOOOOO!",
+   "start": 398.94,
+   "end": 400.27,
+   "shout": true,
+   "wordStarts": [
+    398.94
+   ]
+  },
+  {
+   "text": "You rush through the door.",
+   "start": 400.7,
+   "end": 401.94,
+   "shout": false,
+   "wordStarts": [
+    400.7,
+    400.91,
+    401.24,
+    401.41,
+    401.5
+   ]
+  },
+  {
+   "text": "You wake up in your bed.",
+   "start": 402.41,
+   "end": 403.56,
+   "shout": false,
+   "wordStarts": [
+    402.41,
+    402.52,
+    402.79,
+    402.97,
+    403.06,
+    403.18
+   ]
+  },
+  {
+   "text": "You’re breathing heavily.",
+   "start": 404.02,
+   "end": 405.13,
+   "shout": false,
+   "wordStarts": [
+    404.02,
+    404.11,
+    404.59
+   ]
+  },
+  {
+   "text": "You look at the clock.",
+   "start": 405.61,
+   "end": 406.45,
+   "shout": false,
+   "wordStarts": [
+    405.61,
+    405.69,
+    405.86,
+    405.93,
+    406.0
+   ]
+  },
+  {
+   "text": "It’s exactly the same time as when you first discovered the door.",
+   "start": 406.95,
+   "end": 410.44,
+   "shout": false,
+   "wordStarts": [
+    406.95,
+    407.1,
+    407.73,
+    407.83,
+    408.24,
+    408.62,
+    408.74,
+    408.86,
+    408.96,
+    409.38,
+    409.91,
+    409.99
+   ]
+  },
+  {
+   "text": "It feels like days have passed.",
+   "start": 410.99,
+   "end": 412.73,
+   "shout": false,
+   "wordStarts": [
+    410.99,
+    411.06,
+    411.43,
+    411.6,
+    412.1,
+    412.23
+   ]
+  },
+  {
+   "text": "But somehow…",
+   "start": 413.13,
+   "end": 413.87,
+   "shout": false,
+   "wordStarts": [
+    413.13,
+    413.26
+   ]
+  },
+  {
+   "text": "Not even a minute has gone by.",
+   "start": 414.3,
+   "end": 416.03,
+   "shout": false,
+   "wordStarts": [
+    414.3,
+    414.51,
+    414.7,
+    414.74,
+    415.2,
+    415.39,
+    415.63
+   ]
+  },
+  {
+   "text": "You slowly look towards the place where the mysterious door was.",
+   "start": 416.57,
+   "end": 419.89,
+   "shout": false,
+   "wordStarts": [
+    416.57,
+    416.68,
+    417.23,
+    417.51,
+    417.86,
+    417.94,
+    418.34,
+    418.47,
+    418.54,
+    419.24,
+    419.5
+   ]
+  },
+  {
+   "text": "It’s gone.",
+   "start": 420.49,
+   "end": 421.14,
+   "shout": false,
+   "wordStarts": [
+    420.49,
+    420.65
+   ]
+  },
+  {
+   "text": "You take a deep breath.",
+   "start": 421.69,
+   "end": 422.94,
+   "shout": false,
+   "wordStarts": [
+    421.69,
+    421.77,
+    422.03,
+    422.08,
+    422.48
+   ]
+  },
+  {
+   "text": "Then you look beside your bed.",
+   "start": 423.41,
+   "end": 425.13,
+   "shout": false,
+   "wordStarts": [
+    423.41,
+    423.96,
+    424.07,
+    424.26,
+    424.63,
+    424.74
+   ]
+  },
+  {
+   "text": "The dog isn’t there.",
+   "start": 425.68,
+   "end": 426.96,
+   "shout": false,
+   "wordStarts": [
+    425.68,
+    425.75,
+    426.2,
+    426.56
+   ]
+  },
+  {
+   "text": "You sit down.",
+   "start": 427.52,
+   "end": 428.26,
+   "shout": false,
+   "wordStarts": [
+    427.52,
+    427.61,
+    427.89
+   ]
+  },
+  {
+   "text": "You start crying.",
+   "start": 428.84,
+   "end": 429.73,
+   "shout": false,
+   "wordStarts": [
+    428.84,
+    428.9,
+    429.21
+   ]
+  },
+  {
+   "text": "That dog saved you.",
+   "start": 430.41,
+   "end": 431.8,
+   "shout": false,
+   "wordStarts": [
+    430.41,
+    430.62,
+    431.02,
+    431.54
+   ]
+  },
+  {
+   "text": "And you couldn’t save it.",
+   "start": 432.28,
+   "end": 433.88,
+   "shout": false,
+   "wordStarts": [
+    432.28,
+    432.41,
+    432.77,
+    433.19,
+    433.63
+   ]
+  },
+  {
+   "text": "A few days pass.",
+   "start": 434.57,
+   "end": 435.78,
+   "shout": false,
+   "wordStarts": [
+    434.57,
+    434.61,
+    434.93,
+    435.28
+   ]
+  },
+  {
+   "text": "But you still can’t stop thinking about everything that happened.",
+   "start": 436.07,
+   "end": 439.31,
+   "shout": false,
+   "wordStarts": [
+    436.07,
+    436.22,
+    436.34,
+    436.73,
+    437.01,
+    437.27,
+    437.84,
+    438.13,
+    438.61,
+    438.7
+   ]
+  },
+  {
+   "text": "You keep looking around whenever you walk outside.",
+   "start": 440.02,
+   "end": 442.51,
+   "shout": false,
+   "wordStarts": [
+    440.02,
+    440.11,
+    440.36,
+    440.67,
+    441.15,
+    441.45,
+    441.58,
+    441.87
+   ]
+  },
+  {
+   "text": "Then one day…",
+   "start": 443.28,
+   "end": 444.63,
+   "shout": false,
+   "wordStarts": [
+    443.28,
+    444.03,
+    444.28
+   ]
+  },
+  {
+   "text": "You notice a dog standing in the distance.",
+   "start": 445.27,
+   "end": 447.54,
+   "shout": false,
+   "wordStarts": [
+    445.27,
+    445.43,
+    445.75,
+    445.81,
+    446.33,
+    446.77,
+    446.86,
+    446.93
+   ]
+  },
+  {
+   "text": "You stop.",
+   "start": 448.26,
+   "end": 448.89,
+   "shout": false,
+   "wordStarts": [
+    448.26,
+    448.34
+   ]
+  },
+  {
+   "text": "It looks familiar.",
+   "start": 449.61,
+   "end": 450.9,
+   "shout": false,
+   "wordStarts": [
+    449.61,
+    449.78,
+    450.12
+   ]
+  },
+  {
+   "text": "No…",
+   "start": 451.68,
+   "end": 452.16,
+   "shout": false,
+   "wordStarts": [
+    451.68
+   ]
+  },
+  {
+   "text": "It can’t be.",
+   "start": 452.64,
+   "end": 453.49,
+   "shout": false,
+   "wordStarts": [
+    452.64,
+    452.77,
+    453.19
+   ]
+  },
+  {
+   "text": "It’s the same dog.",
+   "start": 454.18,
+   "end": 455.49,
+   "shout": false,
+   "wordStarts": [
+    454.18,
+    454.33,
+    454.42,
+    454.96
+   ]
+  },
+  {
+   "text": "The exact same dog.",
+   "start": 455.96,
+   "end": 457.53,
+   "shout": false,
+   "wordStarts": [
+    455.96,
+    456.13,
+    456.71,
+    457.08
+   ]
+  },
+  {
+   "text": "It notices you.",
+   "start": 458.26,
+   "end": 459.2,
+   "shout": false,
+   "wordStarts": [
+    458.26,
+    458.37,
+    458.92
+   ]
+  },
+  {
+   "text": "And starts running towards you.",
+   "start": 459.6,
+   "end": 461.08,
+   "shout": false,
+   "wordStarts": [
+    459.6,
+    459.73,
+    460.07,
+    460.55,
+    460.94
+   ]
+  },
+  {
+   "text": "You run towards it too.",
+   "start": 461.73,
+   "end": 463.03,
+   "shout": false,
+   "wordStarts": [
+    461.73,
+    462.0,
+    462.18,
+    462.53,
+    462.71
+   ]
+  },
+  {
+   "text": "You kneel down and hug it tightly.",
+   "start": 463.65,
+   "end": 465.77,
+   "shout": false,
+   "wordStarts": [
+    463.65,
+    463.9,
+    464.16,
+    464.53,
+    464.72,
+    465.08,
+    465.21
+   ]
+  },
+  {
+   "text": "It starts licking your face.",
+   "start": 466.37,
+   "end": 467.89,
+   "shout": false,
+   "wordStarts": [
+    466.37,
+    466.49,
+    466.88,
+    467.24,
+    467.35
+   ]
+  },
+  {
+   "text": "You close your eyes.",
+   "start": 468.54,
+   "end": 469.64,
+   "shout": false,
+   "wordStarts": [
+    468.54,
+    468.64,
+    469.07,
+    469.27
+   ]
+  },
+  {
+   "text": "For the first time since that nightmare…",
+   "start": 470.19,
+   "end": 472.35,
+   "shout": false,
+   "wordStarts": [
+    470.19,
+    470.34,
+    470.43,
+    470.92,
+    471.27,
+    471.55,
+    471.73
+   ]
+  },
+  {
+   "text": "You finally feel safe.",
+   "start": 472.88,
+   "end": 474.54,
+   "shout": false,
+   "wordStarts": [
+    472.88,
+    472.98,
+    473.59,
+    473.97
+   ]
+  },
+  {
+   "text": "And you never let go.",
+   "start": 475.18,
+   "end": 476.63,
+   "shout": false,
+   "wordStarts": [
+    475.18,
+    475.34,
+    475.48,
+    475.9,
+    476.15
+   ]
+  },
+  {
+   "text": "I genuinely worked really hard on this video.",
+   "start": 477.64,
+   "end": 480.27,
+   "shout": false,
+   "wordStarts": [
+    477.64,
+    477.76,
+    478.41,
+    478.74,
+    479.23,
+    479.52,
+    479.63,
+    479.8
+   ]
+  },
+  {
+   "text": "If you enjoyed it, please leave a like and subscribe to Nexora.",
+   "start": 480.65,
+   "end": 483.92,
+   "shout": false,
+   "wordStarts": [
+    480.65,
+    480.76,
+    480.89,
+    481.25,
+    481.48,
+    481.95,
+    482.13,
+    482.16,
+    482.48,
+    482.64,
+    483.22,
+    483.33
+   ]
+  },
+  {
+   "text": "Your support motivates me to make more videos like this.",
+   "start": 484.33,
+   "end": 487.16,
+   "shout": false,
+   "wordStarts": [
+    484.33,
+    484.49,
+    484.92,
+    485.55,
+    485.65,
+    485.72,
+    485.95,
+    486.19,
+    486.64,
+    486.84
+   ]
+  },
+  {
+   "text": "See you in the next one!",
+   "start": 487.57,
+   "end": 488.49,
+   "shout": false,
+   "wordStarts": [
+    487.57,
+    487.76,
+    487.86,
+    487.94,
+    488.0,
+    488.24
+   ]
+  }
+ ]
+}
