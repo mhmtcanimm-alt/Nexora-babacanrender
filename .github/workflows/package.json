@@ -1,0 +1,32 @@
+{
+  "name": "nexora-door-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Main out/video.mp4 --gl=swangle --concurrency=2",
+    "still": "remotion still src/index.ts Main out/still.png --frame=300",
+    "timeline": "python3 tools/build_timeline.py",
+    "audio": "python3 tools/gen_audio.py",
+    "render:preview": "remotion render src/index.ts Main out/preview.mp4 --scale=0.5 --frames=0-900",
+    "render:chunks": "./render/render_chunks.sh",
+    "render:all": "./render/render_all.sh",
+    "check": "./render/check.sh",
+    "render:pov-test": "remotion render src/index.ts PovTest out/pov_test.mp4 --gl=swangle",
+    "render:2d": "remotion render src/index.ts Main2D out/video2d.mp4"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "4.0.250",
+    "@remotion/three": "^4.0.250",
+    "@types/three": "^0.169.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "typescript": "5.6.3"
+  }
+}
